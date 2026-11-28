@@ -1,37 +1,29 @@
-# Power BI Data Analysis & Visualisation
+# World Population Dashboard (Power BI)
 
-## Overview
+Coursework for the **Applied Statistics and Data Visualisation** module of my MSc Data Science at the University of Salford (September–December 2024).
 
-This Power BI report provides **interactive dashboards and data visualisations** to analyse and derive insights from structured datasets. The goal is to identify key patterns, trends, and actionable business insights through data exploration.
+A one-page interactive Power BI report on **world population figures and projections**, linked to a list of economies so the figures can be cut by **region** and **income group**.
 
-## Features
+## What's in the report
 
-- **Data Transformation**: Cleaning, merging, and structuring raw data using Power Query.
-- **Interactive Dashboards**: Visualisations including bar charts, line graphs, and pie charts.
-- **KPI Analysis**: Key performance indicators (KPIs) calculated using **DAX functions**.
-- **Trend Identification**: Time-series analysis to uncover patterns and seasonality.
-- **Filtering & Slicing**: User-friendly slicers to filter data dynamically.
+**Data model:** two tables, *Population Figures & Projections* and *List of economies*, related by country.
 
-## Requirements
+**Visuals:**
+- Top 5 countries by total population (column chart)
+- Rural vs urban population growth over time (stacked area chart)
+- Average life expectancy over time (line chart)
+- Total population by income group (pie chart)
+- Life expectancy against annual population growth, by income group (scatter chart)
+- A world map of countries by region
+- A life expectancy gauge
+- Cards for male population, female population and urbanisation rate (%)
 
-- **Power BI Desktop** (Latest Version)
-- Data source linked within the `.pbix` file (Ensure the dataset is correctly loaded)
+**Interactivity:** slicers for **time period** and **region** filter the whole page.
 
-## Usage
+## Files
 
-1. Open `task1.pbix` in **Power BI Desktop**.
-2. Explore the **interactive dashboards** using filters and visualisation tools.
-3. Analyse trends, KPIs, and insights derived from the dataset.
-4. Modify or extend the report as needed to customise analysis.
+- `task1.pbix`: open it in Power BI Desktop. The data is embedded in the file.
 
-## Results
+## Tech stack
 
-- Provides **data-driven insights** to support decision-making.
-- Identifies trends and key metrics for improved business understanding.
-
-## References
-
-- Power BI Official Documentation: [https://powerbi.microsoft.com/](https://powerbi.microsoft.com/)
-
----
-
+Power BI Desktop
